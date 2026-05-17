@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NIKI — el chiguagua inmortal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="lightbox" id="lightbox">
+  <button class="close-lb" id="closeLb" aria-label="Cerrar">&times;</button>
+  <img id="lbImg" src="" alt="">
+</div>
+
+<section class="hero">
+  <div class="container">
+    <span class="hero-badge">9 anos de leyenda</span>
+    <h1 class="hero-name">
+      Niki
+      <span class="sub">el chiguagua inmortal</span>
+    </h1>
+    <p class="hero-desc">Cuarenta centimetros de pura actitud. Sobreviviente. Amigazo.</p>
+    <div class="stats">
+      <div class="stat-card">
+        <span class="num">40cm</span>
+        <span class="label">altura</span>
+      </div>
+      <div class="stat-card">
+        <span class="num">9</span>
+        <span class="label">anos</span>
+      </div>
+      <div class="stat-card">
+        <span class="num">3</span>
+        <span class="label">mudanzas</span>
+      </div>
+      <div class="stat-card">
+        <span class="num">1</span>
+        <span class="label">atentado</span>
+      </div>
+      <div class="stat-card">
+        <span class="num">&infin;</span>
+        <span class="label">carino</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="gallery">
+  <div class="container">
+    <p class="section-label">el album</p>
+    <h2 class="section-title">Fotografias</h2>
+    <div class="gallery-grid">
+      <figure><img src="imagenes/niki1.jpeg" alt="Niki retrato" onclick="openLb(this.src)"></figure>
+      <figure><img src="imagenes/niki2.jpeg" alt="Niki posando" onclick="openLb(this.src)"></figure>
+      <figure><img src="imagenes/niki3.jpeg" alt="Niki mirando" onclick="openLb(this.src)"></figure>
+      <figure><img src="imagenes/niki4.jpeg" alt="Niki descansando" onclick="openLb(this.src)"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="section-bio">
+  <div class="container">
+    <div class="bio">
+      <div class="bio-card">
+        <span class="numeral">I</span>
+        <h3>Amigable</h3>
+        <p>Niki nunca conoci&oacute; un extra&ntilde;o. Todos son amigos potenciales. Su cola no para.</p>
+        <span class="tag">buen chico</span>
+      </div>
+      <div class="bio-card">
+        <span class="numeral">II</span>
+        <h3>Cari&ntilde;oso</h3>
+        <p>Lo suyo es el amor. Abrazos, lamidas, y dormir en tu regazo. Terapia canina gratis.</p>
+        <span class="tag">tierno</span>
+      </div>
+      <div class="bio-card">
+        <span class="numeral">III</span>
+        <h3>Sobreviviente</h3>
+        <p>Sobrevivi&oacute; un atentado terrorista por un gato. Sali&oacute; victorioso. H&eacute;roe de guerra.</p>
+        <span class="tag">condecorado</span>
+      </div>
+      <div class="bio-card">
+        <span class="numeral">IV</span>
+        <h3>Juguet&oacute;n</h3>
+        <p>De vez en cuando le da la locura y corre como si tuviera dos a&ntilde;os. Explosiones de energ&iacute;a.</p>
+        <span class="tag">zoomies</span>
+      </div>
+      <div class="bio-card big">
+        <span class="numeral">V</span>
+        <h3>Ciudadano del mundo</h3>
+        <p>Niki se mud&oacute; tres veces y siempre se adapt&oacute; como un campe&oacute;n. Cada casa nueva significa m&aacute;s personas que lo amen.</p>
+        <span class="tag">trotamundos</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-timeline">
+  <div class="container">
+    <p class="section-label">cronologia</p>
+    <h2 class="section-title">Su historia</h2>
+    <div class="timeline-track">
+      <div class="timeline-item">
+        <div class="dot"></div>
+        <div class="year">2017</div>
+        <div class="desc">Naci&oacute;. Chiquito pero mat&oacute;n.</div>
+      </div>
+      <div class="timeline-item">
+        <div class="dot"></div>
+        <div class="year">2018</div>
+        <div class="desc">Primera mudanza. Conquist&oacute; su primer hogar.</div>
+      </div>
+      <div class="timeline-item">
+        <div class="dot"></div>
+        <div class="year">2020</div>
+        <div class="desc">Segunda mudanza. M&aacute;s espacio, m&aacute;s zoomies.</div>
+      </div>
+      <div class="timeline-item">
+        <div class="dot"></div>
+        <div class="year">2023</div>
+        <div class="desc">Atentado gatuno. Sobrevivi&oacute;. Leyenda.</div>
+      </div>
+      <div class="timeline-item">
+        <div class="dot"></div>
+        <div class="year">2024</div>
+        <div class="desc">Tercera mudanza. Sigue reinando.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-personality">
+  <div class="container">
+    <p class="section-label">metricas</p>
+    <h2 class="section-title">Personalidad</h2>
+    <div class="bar-list">
+      <div class="bar-item">
+        <div class="bar-label"><span>Cari&ntilde;o</span><span class="pct">100%</span></div>
+        <div class="bar-track"><div class="bar-fill" data-w="100"></div></div>
+      </div>
+      <div class="bar-item">
+        <div class="bar-label"><span>Energ&iacute;a</span><span class="pct">75%</span></div>
+        <div class="bar-track"><div class="bar-fill" data-w="75"></div></div>
+      </div>
+      <div class="bar-item">
+        <div class="bar-label"><span>Amigabilidad</span><span class="pct">95%</span></div>
+        <div class="bar-track"><div class="bar-fill" data-w="95"></div></div>
+      </div>
+      <div class="bar-item">
+        <div class="bar-label"><span>Hambre</span><span class="pct">85%</span></div>
+        <div class="bar-track"><div class="bar-fill" data-w="85"></div></div>
+      </div>
+      <div class="bar-item">
+        <div class="bar-label"><span>Ma&ntilde;a</span><span class="pct">60%</span></div>
+        <div class="bar-track"><div class="bar-fill" data-w="60"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-quote">
+  <div class="container">
+    <div class="quote-box">
+      <blockquote>
+        "Peque&ntilde;o de tama&ntilde;o, gigante de coraz&oacute;n. Sobreviv&iacute; un gato. Qu&eacute; m&aacute;s quer&eacute;s saber."
+      </blockquote>
+      <cite>&mdash; Niki, el chiguagua inmortal</cite>
+    </div>
+  </div>
+</section>
+
+<footer class="section-footer">
+  <div class="container">
+    hecho para Niki &mdash; el perro mas duro del oeste
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
